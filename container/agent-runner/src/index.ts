@@ -223,7 +223,7 @@ async function main(): Promise<void> {
 
   // Create the Copilot client
   const clientOptions: Record<string, unknown> = {
-    logLevel: 'warn',
+    logLevel: 'warning',
     useLoggedInUser: !githubToken,
   };
   if (githubToken) {
